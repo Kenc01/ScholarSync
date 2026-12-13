@@ -233,15 +233,15 @@ export default function SettingsPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#fbf9f4] pt-24 pb-16 px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-[#fbf9f4] pt-[84px] sm:pt-24 pb-16 px-4 sm:px-6 lg:px-8">
       <div className="max-w-5xl mx-auto">
         {/* Header Banner */}
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between pb-6 mb-8 border-b border-black/10 gap-4">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between pb-5 sm:pb-6 mb-6 sm:mb-8 border-b border-black/10 gap-4">
           <div>
             <div className="flex items-center gap-2 text-sm text-[var(--color-brand)] font-semibold uppercase tracking-wider mb-1">
               <Sliders size={16} /> Workspace Configuration
             </div>
-            <h1 className="text-3xl font-serif font-bold text-[#212a3b]">
+            <h1 className="text-2xl sm:text-3xl font-serif font-bold text-[#212a3b]">
               User Preferences & Settings
             </h1>
             <p className="text-sm text-gray-600 mt-1">
@@ -267,9 +267,9 @@ export default function SettingsPage() {
         </div>
 
         {/* Tab Layout Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-6 md:gap-8">
           {/* Sidebar Tabs */}
-          <aside className="md:col-span-1 flex md:flex-col gap-2 overflow-x-auto pb-2 md:pb-0">
+          <aside className="md:col-span-1 flex md:flex-col gap-2 overflow-x-auto -mx-4 px-4 md:mx-0 md:px-0 pb-2 md:pb-0">
             <button
               onClick={() => setActiveTab("theme")}
               className={`flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-sm transition-all text-left whitespace-nowrap ${

@@ -382,7 +382,7 @@ html[data-accent-theme="amber"] {
      NAVBAR COMPONENT
      =========================================== */
   .logo-text {
-    @apply font-semibold text-xl hidden sm:block text-black;
+    @apply font-semibold text-lg sm:text-xl text-black tracking-tight;
   }
   .nav-link-base {
     @apply text-base font-medium leading-6 transition-all;
@@ -554,13 +554,13 @@ html[data-accent-theme="amber"] {
      BOOKS LIBRARY COMPONENT
      =========================================== */
   .library-hero-card {
-    @apply bg-[#f3e4c7] rounded-[14px] p-5 md:p-6 lg:py-6 lg:px-10 relative overflow-hidden flex items-center;
+    @apply bg-[#f3e4c7] rounded-2xl sm:rounded-[14px] p-4 sm:p-6 lg:py-6 lg:px-10 relative overflow-hidden flex items-center shadow-soft-sm;
   }
   .library-hero-content {
-    @apply flex flex-col items-center text-center lg:items-center lg:text-left lg:flex-row lg:justify-between gap-4 lg:gap-6 w-full;
+    @apply flex flex-col items-center text-center lg:items-center lg:text-left lg:flex-row lg:justify-between gap-3.5 sm:gap-4 lg:gap-6 w-full;
   }
   .library-hero-text {
-    @apply flex-1 max-w-full lg:max-w-[400px] flex flex-col gap-3 lg:gap-4 items-center lg:items-start justify-center z-10;
+    @apply flex-1 max-w-full lg:max-w-[400px] flex flex-col gap-2.5 sm:gap-3 lg:gap-4 items-center lg:items-start justify-center z-10;
   }
   .library-hero-title {
     @apply text-[26px] md:text-3xl lg:text-4xl font-semibold text-black tracking-[-0.02em] leading-[32px] md:leading-[42px] font-serif;
@@ -569,7 +569,7 @@ html[data-accent-theme="amber"] {
     @apply text-sm md:text-base text-[#3d485e] leading-5 md:leading-6;
   }
   .library-hero-illustration {
-    @apply flex items-center justify-center mt-2 lg:hidden;
+    @apply flex items-center justify-center my-1 lg:hidden;
   }
   .library-hero-illustration-desktop {
     @apply hidden lg:flex items-center justify-center flex-1 max-w-[400px];
@@ -619,7 +619,7 @@ html[data-accent-theme="amber"] {
     @apply flex-1 py-2 px-4 outline-none text-[var(--text-primary)] placeholder:text-[var(--text-muted)];
   }
   .library-books-grid {
-    @apply grid grid-cols-1 min-[360px]:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-x-3 md:gap-x-10 gap-y-6 md:gap-y-9;
+    @apply grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-x-3.5 md:gap-x-10 gap-y-5 md:gap-y-9;
   }
   .library-empty-card {
     @apply bg-[var(--bg-secondary)] rounded-[14px] p-12 max-w-md mx-auto;
@@ -763,14 +763,14 @@ html[data-accent-theme="amber"] {
     @apply absolute -left-1 top-2 bottom-2 w-3 bg-gradient-to-r from-[#8B7355] to-[#A08060] rounded-l-md z-0;
   }
   .book-card-cover-wrapper {
-    @apply relative bg-white rounded-[14px] overflow-hidden flex items-center justify-center h-[205px] md:h-[240px];
+    @apply relative bg-white rounded-2xl md:rounded-[14px] overflow-hidden flex items-center justify-center h-[185px] sm:h-[210px] md:h-[240px] border border-black/[0.04] shadow-soft-sm active:scale-[0.98] transition-transform duration-150;
   }
   .book-card-cover {
-    @apply w-auto h-[170px] md:h-[200px] object-cover rounded-lg;
+    @apply w-auto h-[155px] sm:h-[175px] md:h-[200px] object-cover rounded-lg;
     box-shadow: var(--shadow-book);
   }
   .book-card-meta {
-    @apply mt-4 md:mt-5 flex-1 flex flex-col gap-1;
+    @apply mt-2.5 sm:mt-4 md:mt-5 flex-1 flex flex-col gap-0.5 sm:gap-1;
   }
   .book-card-title {
     @apply font-bold text-[#212a3b] line-clamp-1 text-base md:text-xl leading-[22px] md:leading-[30px];

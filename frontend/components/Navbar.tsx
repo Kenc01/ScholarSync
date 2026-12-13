@@ -15,9 +15,9 @@ const Navbar = () => {
   const isAdmin = session?.role === "admin";
 
   return (
-    <header className="w-full fixed z-50 bg-[var(--bg-primary)]">
-      <div className="wrapper navbar-height py-4 flex justify-between items-center">
-        <Link href="/" className="flex gap-0.5 items-center">
+    <header className="w-full fixed top-0 inset-x-0 z-50 bg-[var(--bg-primary)]/90 backdrop-blur-md border-b border-black/5 pt-[env(safe-area-inset-top)]">
+      <div className="wrapper navbar-height py-3 md:py-4 flex justify-between items-center">
+        <Link href="/" className="flex gap-1.5 items-center shrink-0">
           <Image
             src="/assets/logo.png"
             alt="ScholarSync"

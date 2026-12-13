@@ -7,14 +7,14 @@ const HeroSection = async () => {
   const session = await getSession();
 
   return (
-    <section className="wrapper mb-10 md:mb-16">
-      <div className="library-hero-card min-h-[400px]">
+    <section className="wrapper mb-6 sm:mb-10 md:mb-16">
+      <div className="library-hero-card min-h-0 lg:min-h-[400px]">
         <div className="library-hero-content">
           {/* Left Part */}
           <div className="library-hero-text">
             <div className="relative">
               {/* Small graphic above title */}
-              <div className="absolute -top-8 left-20 opacity-40">
+              <div className="hidden sm:block absolute -top-8 left-20 opacity-40">
                 <svg
                   width="34"
                   height="34"
@@ -51,9 +51,14 @@ const HeroSection = async () => {
             </div>
 
             <div className="flex items-center gap-2 mb-4">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-[#663820] bg-white px-2 py-0.5 rounded border border-black/5 shadow-sm">
-                Developed by NerdOrgs
-              </span>
+              <Link
+                href="https://keithlar.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[10px] font-bold uppercase tracking-widest text-[#663820] bg-white px-2 py-0.5 rounded border border-black/5 shadow-sm hover:underline underline-offset-2 transition-all"
+              >
+                Developed by Kenc01
+              </Link>
             </div>
 
             <p className="library-hero-description">
@@ -101,15 +106,15 @@ const HeroSection = async () => {
             <Image
               src="/assets/hero-illustration.png"
               alt="Vintage books and a globe"
-              width={300}
-              height={300}
-              className="object-contain"
+              width={210}
+              height={210}
+              className="object-contain w-[170px] h-[170px] sm:w-[220px] sm:h-[220px]"
             />
           </div>
 
           {/* Right Part */}
-          <div className="library-steps-card w-full max-w-md lg:w-auto lg:min-w-[280px] shadow-soft-md">
-            <ul className="space-y-6">
+          <div className="library-steps-card w-full max-w-md lg:w-auto lg:min-w-[280px] shadow-soft-md text-left">
+            <ul className="space-y-3.5 sm:space-y-5">
               <li className="library-step-item">
                 <div className="library-step-number">1</div>
                 <div className="flex flex-col">

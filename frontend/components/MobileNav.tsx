@@ -73,7 +73,7 @@ export default function MobileNav({ status, isAdmin, session }: MobileNavProps) 
         role="dialog"
         aria-modal="true"
         aria-labelledby="mobile-navigation-title"
-        className={`fixed top-0 right-0 h-full w-[min(85vw,300px)] bg-[#f8f4e9] z-50 shadow-2xl p-6 flex flex-col justify-between transition-transform duration-300 ease-in-out ${
+        className={`fixed top-0 right-0 h-dvh w-[min(85vw,300px)] bg-[#f8f4e9] z-50 shadow-2xl px-6 pt-[max(1.5rem,env(safe-area-inset-top))] pb-[max(1.5rem,env(safe-area-inset-bottom))] flex flex-col justify-between transition-transform duration-300 ease-in-out ${
           isOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >

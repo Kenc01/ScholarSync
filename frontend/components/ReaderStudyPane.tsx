@@ -317,13 +317,13 @@ export default function ReaderStudyPane({
       </div>
 
       {/* Pane Content Area */}
-      <div className="flex-1 overflow-y-auto p-4 sm:p-6 space-y-4">
+      <div className="flex-1 overflow-y-auto p-3.5 sm:p-6 pb-[max(1rem,env(safe-area-inset-bottom))] space-y-4">
         {/* ================= TAB 1: AI STUDY GUIDE ================= */}
         {activeTab === "summary" && (
           <div className="space-y-4 max-w-3xl mx-auto">
             {!summaryLoaded && !isSummaryLoading && (
               <div
-                className={`p-8 rounded-2xl text-center border flex flex-col items-center justify-center space-y-4 ${currentStyles.card}`}
+                className={`p-5 sm:p-8 rounded-2xl text-center border flex flex-col items-center justify-center space-y-4 ${currentStyles.card}`}
               >
                 <div className="w-14 h-14 rounded-2xl bg-[var(--color-brand)] text-white flex items-center justify-center shadow-lg">
                   <Sparkles size={28} />
@@ -368,9 +368,9 @@ export default function ReaderStudyPane({
             {summaryLoaded && !isSummaryLoading && (
               <div className="space-y-4 animate-in fade-in duration-300">
                 <div
-                  className={`p-4 rounded-xl border flex items-center justify-between gap-3 ${currentStyles.cardAccent}`}
+                  className={`p-3.5 sm:p-4 rounded-xl border flex flex-wrap items-center justify-between gap-2.5 sm:gap-3 ${currentStyles.cardAccent}`}
                 >
-                  <div className="flex items-center gap-2">
+                  <div className="flex items-center gap-2 min-w-0">
                     <CheckCircle2
                       size={16}
                       className="text-emerald-600 shrink-0"
@@ -386,7 +386,7 @@ export default function ReaderStudyPane({
 
                 <div
                   style={{ fontSize: `${fontSize}px`, lineHeight: 1.6 }}
-                  className={`p-6 rounded-2xl border leading-relaxed prose prose-sm max-w-none prose-headings:font-serif prose-headings:font-bold prose-h3:text-base prose-strong:text-[var(--color-brand)] dark:prose-strong:text-[#f5a97f] ${currentStyles.card}`}
+                  className={`p-4 sm:p-6 rounded-2xl border leading-relaxed prose prose-sm max-w-none prose-headings:font-serif prose-headings:font-bold prose-h3:text-base prose-strong:text-[var(--color-brand)] dark:prose-strong:text-[#f5a97f] ${currentStyles.card}`}
                 >
                   <div className="whitespace-pre-wrap">{summary}</div>
                 </div>

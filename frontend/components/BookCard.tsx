@@ -78,13 +78,14 @@ const BookCard = ({ id, title, author, coverURL, slug, isSample = false }: BookC
         {canManage && (
           <div className="absolute top-2 right-2 z-20" ref={menuRef}>
             <button
+              data-compact-touch
               onClick={(e) => {
                 e.preventDefault();
                 e.stopPropagation();
                 setIsMenuOpen(!isMenuOpen);
               }}
               disabled={isDeleting}
-              className={`min-h-11 min-w-11 flex items-center justify-center p-2.5 bg-white/95 text-[#212a3b] rounded-full transition-all shadow-md backdrop-blur-sm border border-black/5 hover:bg-white ${
+              className={`h-9 w-9 sm:h-10 sm:w-10 flex items-center justify-center bg-white/95 text-[#212a3b] rounded-full transition-all shadow-md backdrop-blur-sm border border-black/10 hover:bg-white ${
                 isMenuOpen
                   ? "opacity-100 scale-100"
                   : "opacity-100 md:opacity-0 md:group-hover:opacity-100 md:scale-90 md:hover:scale-100"

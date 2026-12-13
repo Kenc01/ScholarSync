@@ -37,15 +37,15 @@ const Page = async ({
   const dbBooks = bookResults.success ? (bookResults.data ?? []) : [];
 
   return (
-    <div className="pt-[94px] bg-[#f8f4e9] min-h-screen font-sans">
+    <div className="pt-[84px] sm:pt-[94px] bg-[#f8f4e9] min-h-screen font-sans">
       {/* ==========================================================
           SIGNED IN: THE PROFESSIONAL DASHBOARD
           ========================================================== */}
       {session ? (
         <>
           <HeroSection />
-          <main className="wrapper pb-20">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-10 border-b border-black/5 pb-6 gap-4">
+          <main className="wrapper pb-14 sm:pb-20">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-6 sm:mb-10 border-b border-black/5 pb-4 sm:pb-6 gap-3.5 sm:gap-4">
               <div className="flex flex-wrap items-center gap-2 sm:gap-3">
                 <h2 className="text-xl sm:text-2xl font-bold text-[#212a3b] flex items-center gap-2.5 sm:gap-3">
                   <Layers size={24} className="text-[var(--color-brand)] shrink-0" />
@@ -71,7 +71,7 @@ const Page = async ({
                   />
                 ))
               ) : query ? (
-                <div className="col-span-full text-center py-20 bg-white/50 backdrop-blur-sm rounded-[2rem] border border-dashed border-gray-300">
+                <div className="col-span-full text-center py-12 sm:py-20 px-4 bg-white/50 backdrop-blur-sm rounded-2xl sm:rounded-[2rem] border border-dashed border-gray-300">
                   <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-sm">
                     <BookOpen className="text-gray-400" />
                   </div>
@@ -87,7 +87,7 @@ const Page = async ({
                   </Link>
                 </div>
               ) : (
-                <div className="col-span-full text-center py-24 bg-white/50 backdrop-blur-sm rounded-[2rem] border border-dashed border-gray-300">
+                <div className="col-span-full text-center py-12 sm:py-24 px-4 bg-white/50 backdrop-blur-sm rounded-2xl sm:rounded-[2rem] border border-dashed border-gray-300">
                   <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-sm">
                     <BookOpen className="text-gray-400" />
                   </div>
@@ -121,8 +121,8 @@ const Page = async ({
           </div>
 
           {/* Main Hero - Split Layout */}
-          <section className="wrapper pt-10 pb-16 sm:pt-16 sm:pb-24 md:pt-24 md:pb-40 relative z-10">
-            <div className="flex flex-col lg:flex-row items-center gap-10 sm:gap-16 lg:gap-24">
+          <section className="wrapper pt-4 pb-12 sm:pt-16 sm:pb-24 md:pt-24 md:pb-40 relative z-10">
+            <div className="flex flex-col lg:flex-row items-center gap-8 sm:gap-16 lg:gap-24">
               <div className="flex-1 w-full text-left">
                 <div 
                   className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-[var(--color-brand-soft)]/80 backdrop-blur-sm text-[var(--color-brand)] text-xs font-bold uppercase tracking-wider mb-6 sm:mb-8 border border-[var(--color-brand)]/10 animate-fade-in-up" 
@@ -170,7 +170,7 @@ const Page = async ({
                 {/* Mockup decoration */}
                 <div className="absolute -top-20 -right-20 w-96 h-96 bg-[#f3e4c7]/50 blur-[120px] rounded-full -z-10" />
                 <div className="glass-card rounded-3xl sm:rounded-[2.5rem] p-3 sm:p-4 relative animate-float">
-                  <div className="bg-[#fdfcf6]/90 backdrop-blur-md rounded-2xl sm:rounded-[1.5rem] h-[320px] sm:h-[400px] w-full overflow-hidden flex flex-col border border-white/50">
+                  <div className="bg-[#fdfcf6]/90 backdrop-blur-md rounded-2xl sm:rounded-[1.5rem] min-h-[260px] sm:h-[400px] w-full overflow-hidden flex flex-col border border-white/50">
                     <div className="h-10 sm:h-12 bg-white/60 backdrop-blur-sm border-b border-black/5 flex items-center px-4 sm:px-6 gap-2">
                       <div className="w-3 h-3 rounded-full bg-red-400" />
                       <div className="w-3 h-3 rounded-full bg-yellow-400" />
