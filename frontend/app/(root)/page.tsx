@@ -329,7 +329,18 @@ const Page = async ({
 
           {/* Discreet Footer with Admin Portal Link */}
           <footer className="wrapper pb-12 pt-4 flex flex-col sm:flex-row items-center justify-between text-xs text-[#3d485e]/60 border-t border-black/5 gap-4">
-            <p>© {new Date().getFullYear()} ScholarSync. Engineered by AppDev Group 1.</p>
+            <p>
+              © {new Date().getFullYear()} ScholarSync. Engineered by{" "}
+              <Link
+                href="https://keithlar.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-[#663820] hover:underline underline-offset-2"
+              >
+                Kenc01
+              </Link>
+              .
+            </p>
             <div className="flex items-center gap-6">
               <Link
                 href="/admin-login"

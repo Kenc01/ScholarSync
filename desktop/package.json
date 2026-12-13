@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "ScholarSync Cross-Platform Desktop Application (Electron)",
   "main": "main.js",
-  "author": "AppDev Group 1 (CS-A)",
+  "author": "Kenc01",
   "license": "MIT",
   "scripts": {
     "start": "electron .",

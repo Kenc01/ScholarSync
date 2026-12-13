@@ -24,13 +24,8 @@ The built Windows application (`ScholarSync.exe`) is generated at `desktop/dist/
 
 Because ScholarSync includes a Next.js Web App Manifest (`frontend/app/manifest.ts`), Service Worker (`frontend/public/sw.js`), unified `/backend/*` proxy (`frontend/next.config.ts`), and responsive `< 768px` UI:
 
-### Easiest Method (HTTPS Tunnel — Enables PWA Install, Mic & Auth)
-```powershell
-npm run mobile:live
-```
-1. Wait for the `https://*.lhr.life` URL printed in your terminal.
-2. Open that HTTPS link in **Chrome (Android)** or **Safari (iPhone)**.
-3. Tap **Menu → Install App / Add to Home Screen** — ScholarSync installs with its own app icon and runs full-screen standalone (`display: "standalone"`).
+### Deployed Web / PWA Method (Vercel + Render)
+Open your live Vercel deployment URL in **Chrome (Android)** or **Safari (iPhone)** and tap **Menu → Install App / Add to Home Screen** — ScholarSync installs with its own app icon and runs full-screen standalone (`display: "standalone"`).
 
 ### Local Wi-Fi Method (`http://<YOUR-WIFI-IP>:3000`)
 ```powershell

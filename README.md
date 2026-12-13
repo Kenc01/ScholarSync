@@ -1,10 +1,8 @@
 # ScholarSync: Interactive Study Companion & Knowledge Workspace
 
-ScholarSync is an AI-powered academic learning workspace engineered to convert static textbooks and PDF documents into interactive, conversational knowledge bases with precise page/paragraph citations and voice tutoring.
+ScholarSync is an AI-powered academic learning workspace built by [Kenc01](https://keithlar.vercel.app/) to convert static textbooks and PDF documents into interactive, conversational knowledge bases with precise page/paragraph citations, flashcards, quizzes, and voice tutoring.
 
-> 🚀 **Teammates Quick Start:** Need to install and run the project on your laptop? Read the **[Teammate Local Setup Guide](docs/TEAM_LOCAL_SETUP.md)**.  
-> 🎯 **Sprint Milestones & Roadmap:** Review what we built in the **[Milestones Log](docs/MILESTONES.md)** and our upcoming sprint plans in the **[Development Roadmap](docs/ROADMAP.md)**.  
-> 🎓 **Grading Prep:** Role checklists and scripted interview questions are in **[docs/grading-prep/](docs/grading-prep/)**.
+> 📱 **Cross-Platform Setup:** See **[docs/CROSS_PLATFORM_GUIDE.md](docs/CROSS_PLATFORM_GUIDE.md)** for Windows Desktop (Electron) and Android (Capacitor) builds.
 
 ---
 
@@ -13,10 +11,10 @@ ScholarSync is an AI-powered academic learning workspace engineered to convert s
 As per strict software engineering principles and project specifications, the application is strictly partitioned into two decoupled layers:
 
 ```text
-ScholarSync-Appdev/
+ScholarSync/
 ├── backend/                       # RESTful API Server (Port 5000)
 │   ├── src/
-│   │   ├── config/                # MongoDB Database Connection
+│   │   ├── config/                # MongoDB Database Connection & Swagger
 │   │   ├── controllers/           # API Handlers (Books, AI Chat, Voice Sessions, Admin)
 │   │   ├── models/                # Mongoose Database Schemas
 │   │   ├── routes/                # Modular REST Endpoints
@@ -27,19 +25,21 @@ ScholarSync-Appdev/
 │   ├── package.json
 │   └── README.md                  # REST API & Postman Guide
 │
-├── frontend/                      # Client Application (Port 3000)
-│   ├── app/                       # Next.js App Router (Pure Client Views)
+├── frontend/                      # Client Application (Port 3000) + Android (Capacitor)
+│   ├── app/                       # Next.js App Router Views & PWA Manifest
 │   │   ├── (auth)/                # Sign-in & Sign-up views
-│   │   ├── (root)/                # Dashboard & Admin panel
-│   │   └── books/[slug]/          # Book reader & AI workspace
+│   │   ├── (root)/                # Dashboard, Settings & Admin panel
+│   │   └── books/[slug]/          # Book reader, Flashcards & AI workspace
+│   ├── android/                   # Capacitor Android Native Project
 │   ├── components/                # Modular React UI Components
 │   ├── hooks/                     # Custom Hooks (useSession, useVapi)
 │   ├── lib/actions/               # HTTP REST Client Connectors
-│   ├── public/                    # Assets, logos, and banners
+│   ├── public/                    # Assets, PWA icons, and service worker
 │   ├── .env.example
 │   ├── package.json
 │   └── README.md
 │
+├── desktop/                       # Electron Windows Desktop Wrapper
 └── package.json                   # Root workspace management
 ```
 

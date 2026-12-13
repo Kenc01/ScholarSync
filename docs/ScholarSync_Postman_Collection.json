@@ -185,7 +185,7 @@
               "host": ["{{baseUrl}}"],
               "path": ["api", "chat", "summary"]
             },
-            "description": "ENDPOINT 7 of 10\nGenerates a structured study summary from real book segments via Groq LLM.\n\nReturns markdown with 3 sections:\n  📌 Executive Summary\n  🔑 Key Takeaways\n  📖 Important Terminology\n\nBuilt by: John Vencie R. Sales\nCommit: 'feat: add Groq chapter summary endpoint'\n\nExpected:\n  Status: 200 OK\n  Body: { success: true, data: '### 📌 Executive Summary\\n...' }"
+            "description": "ENDPOINT 7 of 10\nGenerates a structured study summary from real book segments via Groq LLM.\n\nReturns markdown with 3 sections:\n  📌 Executive Summary\n  🔑 Key Takeaways\n  📖 Important Terminology\n\nExpected:\n  Status: 200 OK\n  Body: { success: true, data: '### 📌 Executive Summary\\n...' }"
           }
         },
         {
@@ -206,7 +206,7 @@
               "host": ["{{baseUrl}}"],
               "path": ["api", "chat", "quiz"]
             },
-            "description": "ENDPOINT 8 of 10\nGenerates a 5-question multiple choice quiz from real book content via Groq LLM.\n\nResponse Schema:\n{\n  quizTitle: string,\n  questions: [{\n    id: 1-5,\n    question: string,\n    options: [A, B, C, D],\n    correctIndex: 0-3,\n    explanation: string\n  }]\n}\n\nBuilt by: John Vencie R. Sales\nCommit: '[AI-02] AI Flashcard & Multiple Choice Quiz Generator'\n\nExpected:\n  Status: 200 OK\n  Body: { success: true, data: { quizTitle: '...', questions: [...5 items] } }"
+            "description": "ENDPOINT 8 of 10\nGenerates a 5-question multiple choice quiz from real book content via Groq LLM.\n\nResponse Schema:\n{\n  quizTitle: string,\n  questions: [{\n    id: 1-5,\n    question: string,\n    options: [A, B, C, D],\n    correctIndex: 0-3,\n    explanation: string\n  }]\n}\n\nExpected:\n  Status: 200 OK\n  Body: { success: true, data: { quizTitle: '...', questions: [...5 items] } }"
           }
         },
         {
@@ -221,7 +221,7 @@
               "host": ["{{baseUrl}}"],
               "path": ["api", "chat", "history", "{{bookId}}"]
             },
-            "description": "ENDPOINT 9 of 10\nFetches the last 50 chat messages persisted in MongoDB for this book+user. Sorted chronologically.\n\nRun AFTER Step 6 to prove messages were saved and survive page reloads.\n\nBuilt by: John Vencie R. Sales\nCommit: 'feat(chat): persist textbook conversations across sessions'\n\nExpected:\n  Status: 200 OK\n  Body: { success: true, data: [ { role: 'user', content: '...', createdAt: '...' }, ... ] }"
+            "description": "ENDPOINT 9 of 10\nFetches the last 50 chat messages persisted in MongoDB for this book+user. Sorted chronologically.\n\nRun AFTER Step 6 to prove messages were saved and survive page reloads.\n\nExpected:\n  Status: 200 OK\n  Body: { success: true, data: [ { role: 'user', content: '...', createdAt: '...' }, ... ] }"
           }
         },
         {
@@ -361,7 +361,7 @@
                 ],
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"clerkId\": \"user_demo_scholar_123\",\n  \"email\": \"john.vencie@scholarsync.dev\",\n  \"firstName\": \"John\",\n  \"lastName\": \"Vencie\"\n}",
+                  "raw": "{\n  \"clerkId\": \"user_demo_scholar_123\",\n  \"email\": \"demo.scholar@scholarsync.dev\",\n  \"firstName\": \"Demo\",\n  \"lastName\": \"Scholar\"\n}",
                   "options": { "raw": { "language": "json" } }
                 },
                 "url": {

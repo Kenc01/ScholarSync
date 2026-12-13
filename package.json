@@ -10,7 +10,6 @@
     "desktop": "npm --prefix desktop run start",
     "build:desktop": "npm --prefix desktop run build:win",
     "mobile:sync": "npm --prefix frontend run cap:sync",
-    "mobile:live": "powershell -ExecutionPolicy Bypass -File scripts/start-mobile-tunnel.ps1",
     "install:all": "npm --prefix backend install && npm --prefix frontend install && npm --prefix desktop install",
     "setup:vapi": "node docs/vapi/setup_vapi_assistant.js"
   }
